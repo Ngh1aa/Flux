@@ -200,6 +200,7 @@
   .flux-enhanced .workspace-grid,
   .balance-fill,
   .chart-line { animation: none !important; }
+  .chart-line { stroke-dashoffset: 0; }
   .flux-toast { transition: none; }
 }
 
